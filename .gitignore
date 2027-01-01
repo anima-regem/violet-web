@@ -1,0 +1,24 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+*.key
+*.p12
+*.pfx
+
+# Local tools and generated files
+.DS_Store
+*.log
+coverage/
+
+# Frontend dependencies, build output and caches
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.vite/
+.vercel/
+*.tsbuildinfo
